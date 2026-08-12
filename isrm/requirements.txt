@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+matplotlib
+scikit-learn==1.5.2
+factor-analyzer
+openpyxl
+jupyter
+ipykernel
+folium

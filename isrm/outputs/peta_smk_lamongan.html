@@ -1,0 +1,1997 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_679978ca5b1f163335a50ce7ffbdf2b6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_679978ca5b1f163335a50ce7ffbdf2b6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_679978ca5b1f163335a50ce7ffbdf2b6 = L.map(
+                "map_679978ca5b1f163335a50ce7ffbdf2b6",
+                {
+                    center: [-7.15, 112.65],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d75947c17c09518ec221f7f92c1b3677 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d75947c17c09518ec221f7f92c1b3677.addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+            var marker_8ac6fbf1942f3f241cceb02a188d84f0 = L.marker(
+                [-7.242, 112.1472],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_5e77903c2c7101667421228853f30ee7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92bf96105333f0d1aee39b397b7ccb1a = $(`<div id="html_92bf96105333f0d1aee39b397b7ccb1a" style="width: 100.0%; height: 100.0%;">SMK TRISAKTI MODO</div>`)[0];
+                popup_5e77903c2c7101667421228853f30ee7.setContent(html_92bf96105333f0d1aee39b397b7ccb1a);
+            
+        
+
+        marker_8ac6fbf1942f3f241cceb02a188d84f0.bindPopup(popup_5e77903c2c7101667421228853f30ee7)
+        ;
+
+        
+    
+    
+            var marker_0dcfd8fe05a7414231455c31c005a42e = L.marker(
+                [-7.0642, 112.2753],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_3c4ac35c05ef353aeebdd50e0da3e241 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5dd1d9fdc89882bff552c81a5cdf9616 = $(`<div id="html_5dd1d9fdc89882bff552c81a5cdf9616" style="width: 100.0%; height: 100.0%;">SMK NU SEKARAN</div>`)[0];
+                popup_3c4ac35c05ef353aeebdd50e0da3e241.setContent(html_5dd1d9fdc89882bff552c81a5cdf9616);
+            
+        
+
+        marker_0dcfd8fe05a7414231455c31c005a42e.bindPopup(popup_3c4ac35c05ef353aeebdd50e0da3e241)
+        ;
+
+        
+    
+    
+            var marker_82aa2bd6aad71162a74a94991ebf07ad = L.marker(
+                [-6.9898, 112.3294],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_2e338ea06309a3b25cde0740c6ac8d9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5b462fd4cf128f2e1850fb2e9260a70 = $(`<div id="html_b5b462fd4cf128f2e1850fb2e9260a70" style="width: 100.0%; height: 100.0%;">SMKS NU DARUL HIKAM KARANGGENENG</div>`)[0];
+                popup_2e338ea06309a3b25cde0740c6ac8d9e.setContent(html_b5b462fd4cf128f2e1850fb2e9260a70);
+            
+        
+
+        marker_82aa2bd6aad71162a74a94991ebf07ad.bindPopup(popup_2e338ea06309a3b25cde0740c6ac8d9e)
+        ;
+
+        
+    
+    
+            var marker_3ca57b94c749947c3593ef87124d1d8d = L.marker(
+                [-7.0871, 112.217],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_53fa3797efea7b2f85ad1b52da3854f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28d44e1f05f98296dbce59590c0dd089 = $(`<div id="html_28d44e1f05f98296dbce59590c0dd089" style="width: 100.0%; height: 100.0%;">SMK KESEHATAN NURUL UMMAH BABAT</div>`)[0];
+                popup_53fa3797efea7b2f85ad1b52da3854f5.setContent(html_28d44e1f05f98296dbce59590c0dd089);
+            
+        
+
+        marker_3ca57b94c749947c3593ef87124d1d8d.bindPopup(popup_53fa3797efea7b2f85ad1b52da3854f5)
+        ;
+
+        
+    
+    
+            var marker_2a08caf24bfffef2bf9df6fa9d24ec8e = L.marker(
+                [-7.0974, 112.2639],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_e74f63247f91f0c36c382c068751aef0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3bcafa62ad64a9306eb8abc4feb5e913 = $(`<div id="html_3bcafa62ad64a9306eb8abc4feb5e913" style="width: 100.0%; height: 100.0%;">SMK HASYIM ASY\`ARI PUCUK</div>`)[0];
+                popup_e74f63247f91f0c36c382c068751aef0.setContent(html_3bcafa62ad64a9306eb8abc4feb5e913);
+            
+        
+
+        marker_2a08caf24bfffef2bf9df6fa9d24ec8e.bindPopup(popup_e74f63247f91f0c36c382c068751aef0)
+        ;
+
+        
+    
+    
+            var marker_1c7ab8bb90ee40b4db51b15ad569a203 = L.marker(
+                [-7.2996, 112.1475],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_515b39e0b69902eaab84ddba21cc3d6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ff2ad1cc0838c7cff6f0385ffef1690 = $(`<div id="html_0ff2ad1cc0838c7cff6f0385ffef1690" style="width: 100.0%; height: 100.0%;">SMK UNGGULAN AL-MANSHURIYAH</div>`)[0];
+                popup_515b39e0b69902eaab84ddba21cc3d6d.setContent(html_0ff2ad1cc0838c7cff6f0385ffef1690);
+            
+        
+
+        marker_1c7ab8bb90ee40b4db51b15ad569a203.bindPopup(popup_515b39e0b69902eaab84ddba21cc3d6d)
+        ;
+
+        
+    
+    
+            var marker_6a7dacca94a48a321054a559f8ea358e = L.marker(
+                [-6.8964, 112.3687],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_b5d03279132df935185979988dc81654 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_336b45077bd648b6669caf6a5a1fbd01 = $(`<div id="html_336b45077bd648b6669caf6a5a1fbd01" style="width: 100.0%; height: 100.0%;">SMKS MUHAMMADIYAH 09 PACIRAN</div>`)[0];
+                popup_b5d03279132df935185979988dc81654.setContent(html_336b45077bd648b6669caf6a5a1fbd01);
+            
+        
+
+        marker_6a7dacca94a48a321054a559f8ea358e.bindPopup(popup_b5d03279132df935185979988dc81654)
+        ;
+
+        
+    
+    
+            var marker_3d19ec73693e1d80444400a848df1d9f = L.marker(
+                [-7.2866, 112.2162],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_0a89c06a74ab207cde0854bf1ccc042f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1883d12a0fc42a0e17f4c3d24f5f3785 = $(`<div id="html_1883d12a0fc42a0e17f4c3d24f5f3785" style="width: 100.0%; height: 100.0%;">SMK MAHARDIKA NGIMBANG</div>`)[0];
+                popup_0a89c06a74ab207cde0854bf1ccc042f.setContent(html_1883d12a0fc42a0e17f4c3d24f5f3785);
+            
+        
+
+        marker_3d19ec73693e1d80444400a848df1d9f.bindPopup(popup_0a89c06a74ab207cde0854bf1ccc042f)
+        ;
+
+        
+    
+    
+            var marker_d98ea2d574b3cbeb20153a435799eeee = L.marker(
+                [-7.1102, 112.1706],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_96cdad86b56b5e7b2b74d1a51a5124c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a788e9f4d446a8c486407fd40d8ca477 = $(`<div id="html_a788e9f4d446a8c486407fd40d8ca477" style="width: 100.0%; height: 100.0%;">SMK NU AL BAROKAH BABAT</div>`)[0];
+                popup_96cdad86b56b5e7b2b74d1a51a5124c1.setContent(html_a788e9f4d446a8c486407fd40d8ca477);
+            
+        
+
+        marker_d98ea2d574b3cbeb20153a435799eeee.bindPopup(popup_96cdad86b56b5e7b2b74d1a51a5124c1)
+        ;
+
+        
+    
+    
+            var marker_7c00f81b7254036b610ded430fd06faa = L.marker(
+                [-7.1227616, 112.41791],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_0b3d5db80f9431648efdd5cdbb237c1d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_22f23e76276e921100cc7e24d7257691 = $(`<div id="html_22f23e76276e921100cc7e24d7257691" style="width: 100.0%; height: 100.0%;">SMK MUHAMMADIYAH 4 LAMONGAN</div>`)[0];
+                popup_0b3d5db80f9431648efdd5cdbb237c1d.setContent(html_22f23e76276e921100cc7e24d7257691);
+            
+        
+
+        marker_7c00f81b7254036b610ded430fd06faa.bindPopup(popup_0b3d5db80f9431648efdd5cdbb237c1d)
+        ;
+
+        
+    
+    
+            var marker_6b802cd9a18a7d5cfc7f33d5b198576c = L.marker(
+                [-7.191212, 112.212454],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_9f0acb112475eec2ce5ebb3787620f98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e7cd66048281e34d3eb4ee187c0e622 = $(`<div id="html_8e7cd66048281e34d3eb4ee187c0e622" style="width: 100.0%; height: 100.0%;">SMK ISLAM BUSTANUL HIKMAH</div>`)[0];
+                popup_9f0acb112475eec2ce5ebb3787620f98.setContent(html_8e7cd66048281e34d3eb4ee187c0e622);
+            
+        
+
+        marker_6b802cd9a18a7d5cfc7f33d5b198576c.bindPopup(popup_9f0acb112475eec2ce5ebb3787620f98)
+        ;
+
+        
+    
+    
+            var marker_edfd4f2ee54d53bb13d1ce69381e49aa = L.marker(
+                [-6.9316, 112.3559],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_806c1916be95e5e699d6bbf7cbd9c3c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_927fc8c5e3433372e1c00c4f12ace4ec = $(`<div id="html_927fc8c5e3433372e1c00c4f12ace4ec" style="width: 100.0%; height: 100.0%;">SMK MIFTAHUL ULUM</div>`)[0];
+                popup_806c1916be95e5e699d6bbf7cbd9c3c7.setContent(html_927fc8c5e3433372e1c00c4f12ace4ec);
+            
+        
+
+        marker_edfd4f2ee54d53bb13d1ce69381e49aa.bindPopup(popup_806c1916be95e5e699d6bbf7cbd9c3c7)
+        ;
+
+        
+    
+    
+            var marker_dcfd6d78470ebb8e8df2b37c7e258c51 = L.marker(
+                [-7.293961, 112.104337],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_9e0fcb816cf3f15f1d2044d403714a9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afc7930d2c55661ecf24f5e3ea8a8329 = $(`<div id="html_afc7930d2c55661ecf24f5e3ea8a8329" style="width: 100.0%; height: 100.0%;">SMK BAITUSSALAM BLULUK</div>`)[0];
+                popup_9e0fcb816cf3f15f1d2044d403714a9c.setContent(html_afc7930d2c55661ecf24f5e3ea8a8329);
+            
+        
+
+        marker_dcfd6d78470ebb8e8df2b37c7e258c51.bindPopup(popup_9e0fcb816cf3f15f1d2044d403714a9c)
+        ;
+
+        
+    
+    
+            var marker_c9db2118c0ca3ebbd9090a9e021f37ee = L.marker(
+                [-6.8732, 112.3442],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_f6e1d34787da79292facf2310ac57a04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b98574a7a715d2cd808cd232ce148af3 = $(`<div id="html_b98574a7a715d2cd808cd232ce148af3" style="width: 100.0%; height: 100.0%;">SMK NU MAZRA\`ATUL ULUM PACIRAN</div>`)[0];
+                popup_f6e1d34787da79292facf2310ac57a04.setContent(html_b98574a7a715d2cd808cd232ce148af3);
+            
+        
+
+        marker_c9db2118c0ca3ebbd9090a9e021f37ee.bindPopup(popup_f6e1d34787da79292facf2310ac57a04)
+        ;
+
+        
+    
+    
+            var marker_71eef1e1053dcf807cde956b7c39210d = L.marker(
+                [-6.868, 112.3362],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_4e0d42ed829e74a15920e5be9f3c67b1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d32e69c10f5ef420bc5d087d77b4e36 = $(`<div id="html_7d32e69c10f5ef420bc5d087d77b4e36" style="width: 100.0%; height: 100.0%;">SMK TI MUHAMMADIYAH 11 PACIRAN</div>`)[0];
+                popup_4e0d42ed829e74a15920e5be9f3c67b1.setContent(html_7d32e69c10f5ef420bc5d087d77b4e36);
+            
+        
+
+        marker_71eef1e1053dcf807cde956b7c39210d.bindPopup(popup_4e0d42ed829e74a15920e5be9f3c67b1)
+        ;
+
+        
+    
+    
+            var marker_e2525e1ab022167c31a3a0f7ca9757e6 = L.marker(
+                [-7.17627, 112.3964133],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_a4978f5550a4252d1dae7f8e34a4357a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7852df6da89d9d68ea9a7b5bc6dd8afb = $(`<div id="html_7852df6da89d9d68ea9a7b5bc6dd8afb" style="width: 100.0%; height: 100.0%;">SMK ISLAM TIKUNG</div>`)[0];
+                popup_a4978f5550a4252d1dae7f8e34a4357a.setContent(html_7852df6da89d9d68ea9a7b5bc6dd8afb);
+            
+        
+
+        marker_e2525e1ab022167c31a3a0f7ca9757e6.bindPopup(popup_a4978f5550a4252d1dae7f8e34a4357a)
+        ;
+
+        
+    
+    
+            var marker_f4fc70728bf2133be51f13b079f76676 = L.marker(
+                [-7.109585, 112.409185],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_5b4f5f8fe5536c17bebe4bcf3c0412e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebd55e733c9b31f532d3e27b704f5e86 = $(`<div id="html_ebd55e733c9b31f532d3e27b704f5e86" style="width: 100.0%; height: 100.0%;">SMKS PGRI 1 LAMONGAN</div>`)[0];
+                popup_5b4f5f8fe5536c17bebe4bcf3c0412e0.setContent(html_ebd55e733c9b31f532d3e27b704f5e86);
+            
+        
+
+        marker_f4fc70728bf2133be51f13b079f76676.bindPopup(popup_5b4f5f8fe5536c17bebe4bcf3c0412e0)
+        ;
+
+        
+    
+    
+            var marker_42177ed2a7eaf7a8e20d098caa38dd35 = L.marker(
+                [-7.0586, 112.4556],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_a2a1f5f79225dea82f6e344e670dd986 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e534f82ef3efd54594ef4409b010c15 = $(`<div id="html_5e534f82ef3efd54594ef4409b010c15" style="width: 100.0%; height: 100.0%;">SMK NU 2 GLAGAH</div>`)[0];
+                popup_a2a1f5f79225dea82f6e344e670dd986.setContent(html_5e534f82ef3efd54594ef4409b010c15);
+            
+        
+
+        marker_42177ed2a7eaf7a8e20d098caa38dd35.bindPopup(popup_a2a1f5f79225dea82f6e344e670dd986)
+        ;
+
+        
+    
+    
+            var marker_329a241349142cc60868e60b112dc21c = L.marker(
+                [-7.066335, 112.3877817],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_c630ebc348d67d2a3a9199e334242797 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_356fffc82b968d3a0315d256c0503939 = $(`<div id="html_356fffc82b968d3a0315d256c0503939" style="width: 100.0%; height: 100.0%;">SMK NUSANTARA</div>`)[0];
+                popup_c630ebc348d67d2a3a9199e334242797.setContent(html_356fffc82b968d3a0315d256c0503939);
+            
+        
+
+        marker_329a241349142cc60868e60b112dc21c.bindPopup(popup_c630ebc348d67d2a3a9199e334242797)
+        ;
+
+        
+    
+    
+            var marker_6c765ad80828a4a217436eebbdebee36 = L.marker(
+                [-7.0657533, 112.340798],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_f01173c3d83604ff9b1b9d1d567b04de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b81260cb1d97b3cce6a5ecc9e213cd6 = $(`<div id="html_4b81260cb1d97b3cce6a5ecc9e213cd6" style="width: 100.0%; height: 100.0%;">SMK ABDURRAHMAN WAHID Karanggeneng</div>`)[0];
+                popup_f01173c3d83604ff9b1b9d1d567b04de.setContent(html_4b81260cb1d97b3cce6a5ecc9e213cd6);
+            
+        
+
+        marker_6c765ad80828a4a217436eebbdebee36.bindPopup(popup_f01173c3d83604ff9b1b9d1d567b04de)
+        ;
+
+        
+    
+    
+            var marker_af1df8d9f59516cd5485136d7675b044 = L.marker(
+                [-6.8686, 112.3271],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_17929e9dd4a8510cf4eefa8b7f05a893 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e168803ef1d24cbd9e75f9462e20ad18 = $(`<div id="html_e168803ef1d24cbd9e75f9462e20ad18" style="width: 100.0%; height: 100.0%;">SMKS MUHAMMADIYAH 8 PACIRAN</div>`)[0];
+                popup_17929e9dd4a8510cf4eefa8b7f05a893.setContent(html_e168803ef1d24cbd9e75f9462e20ad18);
+            
+        
+
+        marker_af1df8d9f59516cd5485136d7675b044.bindPopup(popup_17929e9dd4a8510cf4eefa8b7f05a893)
+        ;
+
+        
+    
+    
+            var marker_c6f2c665ccd961794966cb9eade89ee2 = L.marker(
+                [-7.1004, 112.1849],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_3cb90d9e2ab6eeee431abb3e143b4563 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_22e581f085017bce3784295a16238033 = $(`<div id="html_22e581f085017bce3784295a16238033" style="width: 100.0%; height: 100.0%;">SMKS NU 5 BABAT</div>`)[0];
+                popup_3cb90d9e2ab6eeee431abb3e143b4563.setContent(html_22e581f085017bce3784295a16238033);
+            
+        
+
+        marker_c6f2c665ccd961794966cb9eade89ee2.bindPopup(popup_3cb90d9e2ab6eeee431abb3e143b4563)
+        ;
+
+        
+    
+    
+            var marker_a8ea71e916514581d8ec3f5ab12204b0 = L.marker(
+                [-7.1033, 112.1719],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_b20ee182257bdd775dd1c62808d0a887 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a130d63f117bf8e7b92c44d564a25b82 = $(`<div id="html_a130d63f117bf8e7b92c44d564a25b82" style="width: 100.0%; height: 100.0%;">SMKS MUHAMMADIYAH 5 BABAT</div>`)[0];
+                popup_b20ee182257bdd775dd1c62808d0a887.setContent(html_a130d63f117bf8e7b92c44d564a25b82);
+            
+        
+
+        marker_a8ea71e916514581d8ec3f5ab12204b0.bindPopup(popup_b20ee182257bdd775dd1c62808d0a887)
+        ;
+
+        
+    
+    
+            var marker_31fdd0e123a98e0368c500aa09f4229d = L.marker(
+                [-7.2832347, 112.3886754],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_13adfd6c151c29c65fffb11bafc5861e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54942b22a83025ea6b47cccc1838d956 = $(`<div id="html_54942b22a83025ea6b47cccc1838d956" style="width: 100.0%; height: 100.0%;">SMK MODEL A\`ISYATUL WAHIDAH</div>`)[0];
+                popup_13adfd6c151c29c65fffb11bafc5861e.setContent(html_54942b22a83025ea6b47cccc1838d956);
+            
+        
+
+        marker_31fdd0e123a98e0368c500aa09f4229d.bindPopup(popup_13adfd6c151c29c65fffb11bafc5861e)
+        ;
+
+        
+    
+    
+            var marker_f6fa19431e260a33b5ca33901dbcc976 = L.marker(
+                [-6.8808, 112.3902],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_e58857496e934da182a7261b09450a58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57a214cd4246d4c8121f9f42b385ffe6 = $(`<div id="html_57a214cd4246d4c8121f9f42b385ffe6" style="width: 100.0%; height: 100.0%;">SMK SUNAN DRAJAT LAMONGAN</div>`)[0];
+                popup_e58857496e934da182a7261b09450a58.setContent(html_57a214cd4246d4c8121f9f42b385ffe6);
+            
+        
+
+        marker_f6fa19431e260a33b5ca33901dbcc976.bindPopup(popup_e58857496e934da182a7261b09450a58)
+        ;
+
+        
+    
+    
+            var marker_5a62dd93f908bbf918e8a5a1101878fe = L.marker(
+                [-7.1096583, 112.3834327],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_154ba8c96fdfae0af5338b54c8f67a75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_359d0e5def3d1df9416bc2c6b2ed6f47 = $(`<div id="html_359d0e5def3d1df9416bc2c6b2ed6f47" style="width: 100.0%; height: 100.0%;">SMK ISLAM TANFIRUL GHOYYI</div>`)[0];
+                popup_154ba8c96fdfae0af5338b54c8f67a75.setContent(html_359d0e5def3d1df9416bc2c6b2ed6f47);
+            
+        
+
+        marker_5a62dd93f908bbf918e8a5a1101878fe.bindPopup(popup_154ba8c96fdfae0af5338b54c8f67a75)
+        ;
+
+        
+    
+    
+            var marker_61c6cac05d586873a36fb6ec36fdabe3 = L.marker(
+                [-7.021, 112.2815],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_83c832ffa4455f43ad94a54a99851fc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d7d68e9ec998216f0738d8b23370fce = $(`<div id="html_8d7d68e9ec998216f0738d8b23370fce" style="width: 100.0%; height: 100.0%;">SMK ISLAM SEKARAN</div>`)[0];
+                popup_83c832ffa4455f43ad94a54a99851fc3.setContent(html_8d7d68e9ec998216f0738d8b23370fce);
+            
+        
+
+        marker_61c6cac05d586873a36fb6ec36fdabe3.bindPopup(popup_83c832ffa4455f43ad94a54a99851fc3)
+        ;
+
+        
+    
+    
+            var marker_da3b45015e7f99ba688e6d984fc7cfec = L.marker(
+                [-7.035, 112.351],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_d475ff806f606cda35fd7dfc0b0c109c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b32c6046af804308a5fa6d2a39a1e53 = $(`<div id="html_6b32c6046af804308a5fa6d2a39a1e53" style="width: 100.0%; height: 100.0%;">SMK NU 1 KARANGGENENG</div>`)[0];
+                popup_d475ff806f606cda35fd7dfc0b0c109c.setContent(html_6b32c6046af804308a5fa6d2a39a1e53);
+            
+        
+
+        marker_da3b45015e7f99ba688e6d984fc7cfec.bindPopup(popup_d475ff806f606cda35fd7dfc0b0c109c)
+        ;
+
+        
+    
+    
+            var marker_0779687403dbd17dda50d6997884bb4a = L.marker(
+                [-7.0945266, 112.314355],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_578e2c3c614d2ac1a70028f89fd88805 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c27de1ec0f1d7c4d6b17efa117084ead = $(`<div id="html_c27de1ec0f1d7c4d6b17efa117084ead" style="width: 100.0%; height: 100.0%;">SMKS KESEHATAN INSAN BHAKTI HUSADA LAMONGAN</div>`)[0];
+                popup_578e2c3c614d2ac1a70028f89fd88805.setContent(html_c27de1ec0f1d7c4d6b17efa117084ead);
+            
+        
+
+        marker_0779687403dbd17dda50d6997884bb4a.bindPopup(popup_578e2c3c614d2ac1a70028f89fd88805)
+        ;
+
+        
+    
+    
+            var marker_85f347c116f22c207106508e153de94a = L.marker(
+                [-7.2083, 112.1269],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_4a1880113cddf63fe174a58873c941a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c41ef521be03293d452833abe53d656c = $(`<div id="html_c41ef521be03293d452833abe53d656c" style="width: 100.0%; height: 100.0%;">SMKS NU MAMBAUL ULUM MODO</div>`)[0];
+                popup_4a1880113cddf63fe174a58873c941a5.setContent(html_c41ef521be03293d452833abe53d656c);
+            
+        
+
+        marker_85f347c116f22c207106508e153de94a.bindPopup(popup_4a1880113cddf63fe174a58873c941a5)
+        ;
+
+        
+    
+    
+            var marker_7e11446de28685eb48bf968ceb6dbdac = L.marker(
+                [-7.2453, 112.1469],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_bb7e697a24131e01996efeb8ead888e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1357fb50b2862b554ebebaed9337ecc0 = $(`<div id="html_1357fb50b2862b554ebebaed9337ecc0" style="width: 100.0%; height: 100.0%;">SMK MUHAMMADIYAH 6 MODO</div>`)[0];
+                popup_bb7e697a24131e01996efeb8ead888e3.setContent(html_1357fb50b2862b554ebebaed9337ecc0);
+            
+        
+
+        marker_7e11446de28685eb48bf968ceb6dbdac.bindPopup(popup_bb7e697a24131e01996efeb8ead888e3)
+        ;
+
+        
+    
+    
+            var marker_18a6ad4b19c3f4ed360320c5d9837018 = L.marker(
+                [-7.121855, 112.4225383],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_47e0eb51fec9a3f99c7fd71a5086d3de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_052bb8aeef3408548cf8de6430bee5c0 = $(`<div id="html_052bb8aeef3408548cf8de6430bee5c0" style="width: 100.0%; height: 100.0%;">SMKS MUHAMMADIYAH 1 LAMONGAN</div>`)[0];
+                popup_47e0eb51fec9a3f99c7fd71a5086d3de.setContent(html_052bb8aeef3408548cf8de6430bee5c0);
+            
+        
+
+        marker_18a6ad4b19c3f4ed360320c5d9837018.bindPopup(popup_47e0eb51fec9a3f99c7fd71a5086d3de)
+        ;
+
+        
+    
+    
+            var marker_8cc9370b98eb21e78cd35c71c793fb5d = L.marker(
+                [-6.8761, 112.2754],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_6be0f4f36f263cf4587d5e31cb7a6025 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7fadcfa8660789bba0852fe43e45b0d5 = $(`<div id="html_7fadcfa8660789bba0852fe43e45b0d5" style="width: 100.0%; height: 100.0%;">SMK TERPADU INSAN MULIA BRONDONG</div>`)[0];
+                popup_6be0f4f36f263cf4587d5e31cb7a6025.setContent(html_7fadcfa8660789bba0852fe43e45b0d5);
+            
+        
+
+        marker_8cc9370b98eb21e78cd35c71c793fb5d.bindPopup(popup_6be0f4f36f263cf4587d5e31cb7a6025)
+        ;
+
+        
+    
+    
+            var marker_63164fbc6c131d3d1dc8b677d67f3449 = L.marker(
+                [-7.3252, 112.3564],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_700baac9e3f3327b9d4a6611e7c746b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5eb2b5c04c4a6d589d24e873e2de1aaf = $(`<div id="html_5eb2b5c04c4a6d589d24e873e2de1aaf" style="width: 100.0%; height: 100.0%;">SMKS ITTIHADIL IKHWAN</div>`)[0];
+                popup_700baac9e3f3327b9d4a6611e7c746b6.setContent(html_5eb2b5c04c4a6d589d24e873e2de1aaf);
+            
+        
+
+        marker_63164fbc6c131d3d1dc8b677d67f3449.bindPopup(popup_700baac9e3f3327b9d4a6611e7c746b6)
+        ;
+
+        
+    
+    
+            var marker_a2b1242b23de1d1321d377b0878efc2d = L.marker(
+                [-7.1713, 112.399],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_9578aaefe1e4ef25b798bf08ae5d306a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15a49de3afe16b5a92882972bcf38239 = $(`<div id="html_15a49de3afe16b5a92882972bcf38239" style="width: 100.0%; height: 100.0%;">SMK MUHAMMADIYAH 13 TIKUNG</div>`)[0];
+                popup_9578aaefe1e4ef25b798bf08ae5d306a.setContent(html_15a49de3afe16b5a92882972bcf38239);
+            
+        
+
+        marker_a2b1242b23de1d1321d377b0878efc2d.bindPopup(popup_9578aaefe1e4ef25b798bf08ae5d306a)
+        ;
+
+        
+    
+    
+            var marker_dce525bef68b0a5be1ba6493e7348b20 = L.marker(
+                [-6.8747, 112.3716],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_ff4340c885d0dc6f1823058c7c634b5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cbc6ab58ad29669fb9010233f446efd2 = $(`<div id="html_cbc6ab58ad29669fb9010233f446efd2" style="width: 100.0%; height: 100.0%;">SMK DARUL JANNAH AL-MA\`WA PACIRAN</div>`)[0];
+                popup_ff4340c885d0dc6f1823058c7c634b5c.setContent(html_cbc6ab58ad29669fb9010233f446efd2);
+            
+        
+
+        marker_dce525bef68b0a5be1ba6493e7348b20.bindPopup(popup_ff4340c885d0dc6f1823058c7c634b5c)
+        ;
+
+        
+    
+    
+            var marker_6921da85f7a9743841bbc20d084730fc = L.marker(
+                [-7.1242383, 112.4221767],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_7c20ed54abd06f1c5bbd6c6c17017066 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1135fd727fc6bd5c8fd11b9cd0381d0e = $(`<div id="html_1135fd727fc6bd5c8fd11b9cd0381d0e" style="width: 100.0%; height: 100.0%;">SMK NU LAMONGAN</div>`)[0];
+                popup_7c20ed54abd06f1c5bbd6c6c17017066.setContent(html_1135fd727fc6bd5c8fd11b9cd0381d0e);
+            
+        
+
+        marker_6921da85f7a9743841bbc20d084730fc.bindPopup(popup_7c20ed54abd06f1c5bbd6c6c17017066)
+        ;
+
+        
+    
+    
+            var marker_359c538fec8b0a8d7afa5db8a54e0208 = L.marker(
+                [-7.1911, 112.4583],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_cfcc7e0cddf439e585d1fbcc08d60aea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c5c1c04d3d1d2f6d3c08c25e1127f7c0 = $(`<div id="html_c5c1c04d3d1d2f6d3c08c25e1127f7c0" style="width: 100.0%; height: 100.0%;">SMK NEGERI 1 SARIREJO</div>`)[0];
+                popup_cfcc7e0cddf439e585d1fbcc08d60aea.setContent(html_c5c1c04d3d1d2f6d3c08c25e1127f7c0);
+            
+        
+
+        marker_359c538fec8b0a8d7afa5db8a54e0208.bindPopup(popup_cfcc7e0cddf439e585d1fbcc08d60aea)
+        ;
+
+        
+    
+    
+            var marker_da9853c92930d4282cdb2265db006e61 = L.marker(
+                [-7.1761511, 112.2856165],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_41fc7fe3729bde5964e630e157bfef4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1aa170a379b4df09f7afce2631d4f855 = $(`<div id="html_1aa170a379b4df09f7afce2631d4f855" style="width: 100.0%; height: 100.0%;">SMKS MAZROATUL ULUM SUGIO</div>`)[0];
+                popup_41fc7fe3729bde5964e630e157bfef4c.setContent(html_1aa170a379b4df09f7afce2631d4f855);
+            
+        
+
+        marker_da9853c92930d4282cdb2265db006e61.bindPopup(popup_41fc7fe3729bde5964e630e157bfef4c)
+        ;
+
+        
+    
+    
+            var marker_42a517c2b72b13167795cf62a2cc1ce4 = L.marker(
+                [-7.2916, 112.3573],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_f21f9064a3d68da8cc840423f6072794 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37d19f486c46e4732692ab384c13da8f = $(`<div id="html_37d19f486c46e4732692ab384c13da8f" style="width: 100.0%; height: 100.0%;">SMK MA\`ARIF NU MANTUP</div>`)[0];
+                popup_f21f9064a3d68da8cc840423f6072794.setContent(html_37d19f486c46e4732692ab384c13da8f);
+            
+        
+
+        marker_42a517c2b72b13167795cf62a2cc1ce4.bindPopup(popup_f21f9064a3d68da8cc840423f6072794)
+        ;
+
+        
+    
+    
+            var marker_705733f16ab73b037e171c9690ecc794 = L.marker(
+                [-7.2806, 112.2131],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_b2b81184cb9547c9f20ad5148b778e03 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aaf11bfa3f9d3c17f0ed4bc9f29c9648 = $(`<div id="html_aaf11bfa3f9d3c17f0ed4bc9f29c9648" style="width: 100.0%; height: 100.0%;">SMKS MUHAMMADIYAH 3 NGIMBANG</div>`)[0];
+                popup_b2b81184cb9547c9f20ad5148b778e03.setContent(html_aaf11bfa3f9d3c17f0ed4bc9f29c9648);
+            
+        
+
+        marker_705733f16ab73b037e171c9690ecc794.bindPopup(popup_b2b81184cb9547c9f20ad5148b778e03)
+        ;
+
+        
+    
+    
+            var marker_804ff2db17550890e847fc5348315b83 = L.marker(
+                [-6.9074, 112.2106],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_63936c33febd7d7a4b2fec2223f9980b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_817afccb39c171f1df76114c58b38e02 = $(`<div id="html_817afccb39c171f1df76114c58b38e02" style="width: 100.0%; height: 100.0%;">SMK NEGERI 1 BRONDONG</div>`)[0];
+                popup_63936c33febd7d7a4b2fec2223f9980b.setContent(html_817afccb39c171f1df76114c58b38e02);
+            
+        
+
+        marker_804ff2db17550890e847fc5348315b83.bindPopup(popup_63936c33febd7d7a4b2fec2223f9980b)
+        ;
+
+        
+    
+    
+            var marker_9c25f1f45f9d23d5fe9729d62f450166 = L.marker(
+                [-7.1567, 112.2938],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_4d4d32475d37d9fb07fdebe867e3c4d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6080ce8b9b455523cb9f238c55050f7 = $(`<div id="html_f6080ce8b9b455523cb9f238c55050f7" style="width: 100.0%; height: 100.0%;">SMK SUNAN DRAJAT SUGIO</div>`)[0];
+                popup_4d4d32475d37d9fb07fdebe867e3c4d8.setContent(html_f6080ce8b9b455523cb9f238c55050f7);
+            
+        
+
+        marker_9c25f1f45f9d23d5fe9729d62f450166.bindPopup(popup_4d4d32475d37d9fb07fdebe867e3c4d8)
+        ;
+
+        
+    
+    
+            var marker_e346bed1c3286bc1d80e973df3fc8339 = L.marker(
+                [-6.877, 112.4011],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_41df638d87334534e476534fbdb7de51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3871dbd428f5f50b917aae765503d59f = $(`<div id="html_3871dbd428f5f50b917aae765503d59f" style="width: 100.0%; height: 100.0%;">SMKS TARBIYATUS SHIBYAN PACIRAN</div>`)[0];
+                popup_41df638d87334534e476534fbdb7de51.setContent(html_3871dbd428f5f50b917aae765503d59f);
+            
+        
+
+        marker_e346bed1c3286bc1d80e973df3fc8339.bindPopup(popup_41df638d87334534e476534fbdb7de51)
+        ;
+
+        
+    
+    
+            var marker_e3bae7b51789105c6a84604d8ae95f0e = L.marker(
+                [-6.8785, 112.3797],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_309eba596fd617beda95f1c4e3d1ffb8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75494164780d7f55e32d7d6f22901a21 = $(`<div id="html_75494164780d7f55e32d7d6f22901a21" style="width: 100.0%; height: 100.0%;">SMK TERPADU TARBIYATUT THOLABAH</div>`)[0];
+                popup_309eba596fd617beda95f1c4e3d1ffb8.setContent(html_75494164780d7f55e32d7d6f22901a21);
+            
+        
+
+        marker_e3bae7b51789105c6a84604d8ae95f0e.bindPopup(popup_309eba596fd617beda95f1c4e3d1ffb8)
+        ;
+
+        
+    
+    
+            var marker_6b3a8ac21fc8dbb5b5eeab76e0df2c9c = L.marker(
+                [-7.1137533, 112.4217983],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_7388d28502b698af3d6d0eb74546362b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e615f1e2f6beab8b7a45eb2eaaf964f4 = $(`<div id="html_e615f1e2f6beab8b7a45eb2eaaf964f4" style="width: 100.0%; height: 100.0%;">SMK NEGERI 1 LAMONGAN</div>`)[0];
+                popup_7388d28502b698af3d6d0eb74546362b.setContent(html_e615f1e2f6beab8b7a45eb2eaaf964f4);
+            
+        
+
+        marker_6b3a8ac21fc8dbb5b5eeab76e0df2c9c.bindPopup(popup_7388d28502b698af3d6d0eb74546362b)
+        ;
+
+        
+    
+    
+            var marker_02083fd8f86a90eee9c16d3942b008d1 = L.marker(
+                [-7.287, 112.2207],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_8f03de8a18998c49c9442545e33fb59c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec57effb703221485dcea8d630337b2c = $(`<div id="html_ec57effb703221485dcea8d630337b2c" style="width: 100.0%; height: 100.0%;">SMK NEGERI 1 SAMBENG LAMONGAN</div>`)[0];
+                popup_8f03de8a18998c49c9442545e33fb59c.setContent(html_ec57effb703221485dcea8d630337b2c);
+            
+        
+
+        marker_02083fd8f86a90eee9c16d3942b008d1.bindPopup(popup_8f03de8a18998c49c9442545e33fb59c)
+        ;
+
+        
+    
+    
+            var marker_aeb483f6f3d2d735239205677de19bc9 = L.marker(
+                [-7.0002, 112.3862],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_6bc428939a2c3b04e03dce144ce30825 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0f108685a1c4b49029aad63ef7d9d71 = $(`<div id="html_d0f108685a1c4b49029aad63ef7d9d71" style="width: 100.0%; height: 100.0%;">SMK NEGERI 1 KALITENGAH LAMONGAN</div>`)[0];
+                popup_6bc428939a2c3b04e03dce144ce30825.setContent(html_d0f108685a1c4b49029aad63ef7d9d71);
+            
+        
+
+        marker_aeb483f6f3d2d735239205677de19bc9.bindPopup(popup_6bc428939a2c3b04e03dce144ce30825)
+        ;
+
+        
+    
+    
+            var marker_deaf141010a7a019d8d0ba653c711dee = L.marker(
+                [-7.0261979, 112.2361422],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_333fa81b98ff762a1d14088593e375ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a238e5eb74853de0b4f4ff4c479e882 = $(`<div id="html_0a238e5eb74853de0b4f4ff4c479e882" style="width: 100.0%; height: 100.0%;">SMK FATHUL HIDAYAH</div>`)[0];
+                popup_333fa81b98ff762a1d14088593e375ac.setContent(html_0a238e5eb74853de0b4f4ff4c479e882);
+            
+        
+
+        marker_deaf141010a7a019d8d0ba653c711dee.bindPopup(popup_333fa81b98ff762a1d14088593e375ac)
+        ;
+
+        
+    
+    
+            var marker_dc11c002f42f4f07e597e8c860a0c297 = L.marker(
+                [-7.099, 112.2631],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_7c8b23b6467bcce11dc95f6b106bcc3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8afb4223623104346488739a32798598 = $(`<div id="html_8afb4223623104346488739a32798598" style="width: 100.0%; height: 100.0%;">SMK IDHOTUN NASYI\`IN KALITENGAH</div>`)[0];
+                popup_7c8b23b6467bcce11dc95f6b106bcc3b.setContent(html_8afb4223623104346488739a32798598);
+            
+        
+
+        marker_dc11c002f42f4f07e597e8c860a0c297.bindPopup(popup_7c8b23b6467bcce11dc95f6b106bcc3b)
+        ;
+
+        
+    
+    
+            var marker_d482a375b1acbdd14768c308cf2f441b = L.marker(
+                [-7.0933233, 112.3247],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_669fc12a1287377e9f6b16b4cea3f350 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44a0276deb3eb426c5699a4a1e3aadf3 = $(`<div id="html_44a0276deb3eb426c5699a4a1e3aadf3" style="width: 100.0%; height: 100.0%;">SMK NU 1 SUKODADI</div>`)[0];
+                popup_669fc12a1287377e9f6b16b4cea3f350.setContent(html_44a0276deb3eb426c5699a4a1e3aadf3);
+            
+        
+
+        marker_d482a375b1acbdd14768c308cf2f441b.bindPopup(popup_669fc12a1287377e9f6b16b4cea3f350)
+        ;
+
+        
+    
+    
+            var marker_575833a2b3444a8bf32373f777aa7c13 = L.marker(
+                [-7.1896, 112.1729],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_3b44ecb08ef32a1cdd80d08f20dd90fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_391ca3814e1ab2169acdb838bc99e52e = $(`<div id="html_391ca3814e1ab2169acdb838bc99e52e" style="width: 100.0%; height: 100.0%;">SMKS NU 1 KEDUNGPRING</div>`)[0];
+                popup_3b44ecb08ef32a1cdd80d08f20dd90fd.setContent(html_391ca3814e1ab2169acdb838bc99e52e);
+            
+        
+
+        marker_575833a2b3444a8bf32373f777aa7c13.bindPopup(popup_3b44ecb08ef32a1cdd80d08f20dd90fd)
+        ;
+
+        
+    
+    
+            var marker_9f1c7dd5f29dfebbdb792d5d08a0f635 = L.marker(
+                [-7.1161, 112.4233],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_a8f9f3665e63e3b23c0e4d718476ca84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cab421db0f23c05e905287694f729418 = $(`<div id="html_cab421db0f23c05e905287694f729418" style="width: 100.0%; height: 100.0%;">SMK NEGERI 2 LAMONGAN</div>`)[0];
+                popup_a8f9f3665e63e3b23c0e4d718476ca84.setContent(html_cab421db0f23c05e905287694f729418);
+            
+        
+
+        marker_9f1c7dd5f29dfebbdb792d5d08a0f635.bindPopup(popup_a8f9f3665e63e3b23c0e4d718476ca84)
+        ;
+
+        
+    
+    
+            var marker_de5a191293edbba3f4ad6549d8c3c7d3 = L.marker(
+                [-6.9143, 112.3519],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_6deb7309beead25afc1c603e4fa9c60b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_699588f2adbc405f8f67ace570746a3c = $(`<div id="html_699588f2adbc405f8f67ace570746a3c" style="width: 100.0%; height: 100.0%;">SMKS DARMA PLUS</div>`)[0];
+                popup_6deb7309beead25afc1c603e4fa9c60b.setContent(html_699588f2adbc405f8f67ace570746a3c);
+            
+        
+
+        marker_de5a191293edbba3f4ad6549d8c3c7d3.bindPopup(popup_6deb7309beead25afc1c603e4fa9c60b)
+        ;
+
+        
+    
+    
+            var marker_0113b1509f065cc022e34bb8a86e61ea = L.marker(
+                [-7.0896, 112.5087],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_6c761e9f8d22a09815c2ee5eff4a0e51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9baa6273f10157c4337727d8d312e135 = $(`<div id="html_9baa6273f10157c4337727d8d312e135" style="width: 100.0%; height: 100.0%;">SMK NU 1 BUSTANUL ULUM</div>`)[0];
+                popup_6c761e9f8d22a09815c2ee5eff4a0e51.setContent(html_9baa6273f10157c4337727d8d312e135);
+            
+        
+
+        marker_0113b1509f065cc022e34bb8a86e61ea.bindPopup(popup_6c761e9f8d22a09815c2ee5eff4a0e51)
+        ;
+
+        
+    
+    
+            var marker_ef11d4b39c97f411d4fdef0c1f354457 = L.marker(
+                [-7.1025842, 112.2249931],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_dbea139a6696ff2574fd6600e6e9d5ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1aa2d711441b248eaeb20537f0a2e739 = $(`<div id="html_1aa2d711441b248eaeb20537f0a2e739" style="width: 100.0%; height: 100.0%;">SMK TERPADU AL-MUBTADI\`IN Banaran</div>`)[0];
+                popup_dbea139a6696ff2574fd6600e6e9d5ac.setContent(html_1aa2d711441b248eaeb20537f0a2e739);
+            
+        
+
+        marker_ef11d4b39c97f411d4fdef0c1f354457.bindPopup(popup_dbea139a6696ff2574fd6600e6e9d5ac)
+        ;
+
+        
+    
+    
+            var marker_f897e36df0777836a78f58ed5a26c496 = L.marker(
+                [-6.88, 112.2929],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_e48cdace8cb2d3a9421260259a7ca42a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_154b8de4ee788ab60d7d2bd59c0ecbdc = $(`<div id="html_154b8de4ee788ab60d7d2bd59c0ecbdc" style="width: 100.0%; height: 100.0%;">SMK Negeri Maritim Jawa Timur di Lamongan</div>`)[0];
+                popup_e48cdace8cb2d3a9421260259a7ca42a.setContent(html_154b8de4ee788ab60d7d2bd59c0ecbdc);
+            
+        
+
+        marker_f897e36df0777836a78f58ed5a26c496.bindPopup(popup_e48cdace8cb2d3a9421260259a7ca42a)
+        ;
+
+        
+    
+    
+            var marker_6a14c16fe3d5adf99ecd050e5f5cb7b3 = L.marker(
+                [-7.1037, 112.1884],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_b46fe406fc7f83ed095f3a9c98bc0f4a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5926f9e55eb03d58d831026f03a8fe0e = $(`<div id="html_5926f9e55eb03d58d831026f03a8fe0e" style="width: 100.0%; height: 100.0%;">SMKS PGRI 2 BABAT</div>`)[0];
+                popup_b46fe406fc7f83ed095f3a9c98bc0f4a.setContent(html_5926f9e55eb03d58d831026f03a8fe0e);
+            
+        
+
+        marker_6a14c16fe3d5adf99ecd050e5f5cb7b3.bindPopup(popup_b46fe406fc7f83ed095f3a9c98bc0f4a)
+        ;
+
+        
+    
+    
+            var marker_0dde8d386ceadb77f6f200e594517fe5 = L.marker(
+                [-6.9854, 112.2842],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_9da8e287d004f622a0b1f50555233ee4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75c3978fd0325fb515d82c1c33fb066c = $(`<div id="html_75c3978fd0325fb515d82c1c33fb066c" style="width: 100.0%; height: 100.0%;">SMK WACHID HASJIM MADURAN</div>`)[0];
+                popup_9da8e287d004f622a0b1f50555233ee4.setContent(html_75c3978fd0325fb515d82c1c33fb066c);
+            
+        
+
+        marker_0dde8d386ceadb77f6f200e594517fe5.bindPopup(popup_9da8e287d004f622a0b1f50555233ee4)
+        ;
+
+        
+    
+    
+            var marker_d622014f23be70c9e729e0f17cd886f7 = L.marker(
+                [-7.152, 112.2921],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_4d95a07b9e0d951777f06dc69261b066 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90218b800293dcd4bfeb783a5fdba322 = $(`<div id="html_90218b800293dcd4bfeb783a5fdba322" style="width: 100.0%; height: 100.0%;">SMK NU SUGIO</div>`)[0];
+                popup_4d95a07b9e0d951777f06dc69261b066.setContent(html_90218b800293dcd4bfeb783a5fdba322);
+            
+        
+
+        marker_d622014f23be70c9e729e0f17cd886f7.bindPopup(popup_4d95a07b9e0d951777f06dc69261b066)
+        ;
+
+        
+    
+    
+            var marker_e3a892dc31444ef48931e3939b07d578 = L.marker(
+                [-7.0632, 112.242],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_5aa434f03892e8d151a69dedc07fa5c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d87f76950e728f6ceb59f8745a474d00 = $(`<div id="html_d87f76950e728f6ceb59f8745a474d00" style="width: 100.0%; height: 100.0%;">SMK MUHAMMADIYAH 12 SEKARAN</div>`)[0];
+                popup_5aa434f03892e8d151a69dedc07fa5c5.setContent(html_d87f76950e728f6ceb59f8745a474d00);
+            
+        
+
+        marker_e3a892dc31444ef48931e3939b07d578.bindPopup(popup_5aa434f03892e8d151a69dedc07fa5c5)
+        ;
+
+        
+    
+    
+            var marker_e2ab016dee84f3e29e5d933dcaad5431 = L.marker(
+                [-7.0983, 112.2473],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_1c3483f72b7423ee08a91a8c3b40a414 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fb685b6c9528be8f06a09d5af03b7c9 = $(`<div id="html_4fb685b6c9528be8f06a09d5af03b7c9" style="width: 100.0%; height: 100.0%;">SMK NU 1 BABAT</div>`)[0];
+                popup_1c3483f72b7423ee08a91a8c3b40a414.setContent(html_4fb685b6c9528be8f06a09d5af03b7c9);
+            
+        
+
+        marker_e2ab016dee84f3e29e5d933dcaad5431.bindPopup(popup_1c3483f72b7423ee08a91a8c3b40a414)
+        ;
+
+        
+    
+    
+            var marker_89aa17d1ed215f5933b1224097beee4e = L.marker(
+                [-7.2727, 112.3505],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_502c77c1e6e02670863a1178abcfe3f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f67682bbc95de3bf75790e470520837d = $(`<div id="html_f67682bbc95de3bf75790e470520837d" style="width: 100.0%; height: 100.0%;">SMKS MUHAMMADIYAH 10 MANTUP</div>`)[0];
+                popup_502c77c1e6e02670863a1178abcfe3f3.setContent(html_f67682bbc95de3bf75790e470520837d);
+            
+        
+
+        marker_89aa17d1ed215f5933b1224097beee4e.bindPopup(popup_502c77c1e6e02670863a1178abcfe3f3)
+        ;
+
+        
+    
+    
+            var marker_630120f29512a434baec72e09f5802eb = L.marker(
+                [-6.8751, 112.3952],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_31da23d72fd1007bfadf51d4baea4c1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_456ffa4590de16bf31145f63f080c004 = $(`<div id="html_456ffa4590de16bf31145f63f080c004" style="width: 100.0%; height: 100.0%;">SMK ENTREPRENEUR AL - AZHAR</div>`)[0];
+                popup_31da23d72fd1007bfadf51d4baea4c1f.setContent(html_456ffa4590de16bf31145f63f080c004);
+            
+        
+
+        marker_630120f29512a434baec72e09f5802eb.bindPopup(popup_31da23d72fd1007bfadf51d4baea4c1f)
+        ;
+
+        
+    
+    
+            var marker_781ccbb35c75bad8d9de02bf331ea5c6 = L.marker(
+                [-7.1083, 112.2931],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_a0368ec05c9791061165411511c943ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3757e5c2e1a1b4442b3ac0b2eab98535 = $(`<div id="html_3757e5c2e1a1b4442b3ac0b2eab98535" style="width: 100.0%; height: 100.0%;">SMKS ROUDLOTUS SHOLIHIN PUCUK</div>`)[0];
+                popup_a0368ec05c9791061165411511c943ac.setContent(html_3757e5c2e1a1b4442b3ac0b2eab98535);
+            
+        
+
+        marker_781ccbb35c75bad8d9de02bf331ea5c6.bindPopup(popup_a0368ec05c9791061165411511c943ac)
+        ;
+
+        
+    
+    
+            var marker_12bf2991bf23b9eaede569a6097b8aea = L.marker(
+                [-6.9755894, 112.3063216],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_30d8450dd7d53d08df2334ee03cc3ee3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00571c55898f2b9f1b0405d4270b1e5b = $(`<div id="html_00571c55898f2b9f1b0405d4270b1e5b" style="width: 100.0%; height: 100.0%;">SMK NU AL-HIDAYAH MADURAN</div>`)[0];
+                popup_30d8450dd7d53d08df2334ee03cc3ee3.setContent(html_00571c55898f2b9f1b0405d4270b1e5b);
+            
+        
+
+        marker_12bf2991bf23b9eaede569a6097b8aea.bindPopup(popup_30d8450dd7d53d08df2334ee03cc3ee3)
+        ;
+
+        
+    
+    
+            var marker_984eb8eb8eddde85d81f2e7cf1e4b6e5 = L.marker(
+                [-7.3408, 112.2157],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_6e903258148ef7039e3ceefeabe7f512 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a27cf4f788ede4e30ac6b5a10046d2d6 = $(`<div id="html_a27cf4f788ede4e30ac6b5a10046d2d6" style="width: 100.0%; height: 100.0%;">SMK NU AL HIDAYAH NGIMBANG</div>`)[0];
+                popup_6e903258148ef7039e3ceefeabe7f512.setContent(html_a27cf4f788ede4e30ac6b5a10046d2d6);
+            
+        
+
+        marker_984eb8eb8eddde85d81f2e7cf1e4b6e5.bindPopup(popup_6e903258148ef7039e3ceefeabe7f512)
+        ;
+
+        
+    
+    
+            var marker_34fd31dc0418ed37e0560739bec38199 = L.marker(
+                [-6.9034, 112.2804],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_591b4817b7d1e5858bba9c09b71c9e5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd7cab39ebb5973d2cebd49e89edcdb5 = $(`<div id="html_dd7cab39ebb5973d2cebd49e89edcdb5" style="width: 100.0%; height: 100.0%;">SMK TERPADU PONPES ASY-SYAFI\`IYAH</div>`)[0];
+                popup_591b4817b7d1e5858bba9c09b71c9e5e.setContent(html_dd7cab39ebb5973d2cebd49e89edcdb5);
+            
+        
+
+        marker_34fd31dc0418ed37e0560739bec38199.bindPopup(popup_591b4817b7d1e5858bba9c09b71c9e5e)
+        ;
+
+        
+    
+    
+            var marker_2c91df860743641e2cae0cf89f729777 = L.marker(
+                [-7.286124, 112.17549],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_315b53dd7c6d66ba307245761b580e60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_652f02bb661cd51cefc77054058db259 = $(`<div id="html_652f02bb661cd51cefc77054058db259" style="width: 100.0%; height: 100.0%;">SMK DARUL HIKMAH NGIMBANG</div>`)[0];
+                popup_315b53dd7c6d66ba307245761b580e60.setContent(html_652f02bb661cd51cefc77054058db259);
+            
+        
+
+        marker_2c91df860743641e2cae0cf89f729777.bindPopup(popup_315b53dd7c6d66ba307245761b580e60)
+        ;
+
+        
+    
+    
+            var marker_0869c6b1613f292ece4bbc405343abba = L.marker(
+                [-7.3464, 112.1166],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_0d28e4174ec8ac53df4a6fda2522adff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f9ec2267b012ed6d8d864a39d5b167d = $(`<div id="html_4f9ec2267b012ed6d8d864a39d5b167d" style="width: 100.0%; height: 100.0%;">SMKS AHMAD YANI SUKORAME</div>`)[0];
+                popup_0d28e4174ec8ac53df4a6fda2522adff.setContent(html_4f9ec2267b012ed6d8d864a39d5b167d);
+            
+        
+
+        marker_0869c6b1613f292ece4bbc405343abba.bindPopup(popup_0d28e4174ec8ac53df4a6fda2522adff)
+        ;
+
+        
+    
+    
+            var marker_d87f61651f3afd29a29a017c56e32e19 = L.marker(
+                [-7.1220299, 112.3882538],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_9be0126434ce69f9dc98aad332ea6bec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85055f840c87c22629ac6a9db24c5679 = $(`<div id="html_85055f840c87c22629ac6a9db24c5679" style="width: 100.0%; height: 100.0%;">SMK THORIQUL ULUM LAMONGAN</div>`)[0];
+                popup_9be0126434ce69f9dc98aad332ea6bec.setContent(html_85055f840c87c22629ac6a9db24c5679);
+            
+        
+
+        marker_d87f61651f3afd29a29a017c56e32e19.bindPopup(popup_9be0126434ce69f9dc98aad332ea6bec)
+        ;
+
+        
+    
+    
+            var marker_7bbaa38f8327947f7b23aad61dbae7a2 = L.marker(
+                [-7.064, 112.4932],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_70d87f79f2d981ffd6042ed3872107c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_880b1e215666593b27ec648b9fdb1f09 = $(`<div id="html_880b1e215666593b27ec648b9fdb1f09" style="width: 100.0%; height: 100.0%;">SMKS WAHID HASYIM GLAGAH</div>`)[0];
+                popup_70d87f79f2d981ffd6042ed3872107c7.setContent(html_880b1e215666593b27ec648b9fdb1f09);
+            
+        
+
+        marker_7bbaa38f8327947f7b23aad61dbae7a2.bindPopup(popup_70d87f79f2d981ffd6042ed3872107c7)
+        ;
+
+        
+    
+    
+            var marker_9863e05662f2eb80ccd98849343af5a1 = L.marker(
+                [-7.1474, 112.1995],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_b06c65282b1a67c7a330d80773b8b0a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_600d63e5f30d344fb9d040f55b33e6ab = $(`<div id="html_600d63e5f30d344fb9d040f55b33e6ab" style="width: 100.0%; height: 100.0%;">SMK TERPADU NURUL UMMAH</div>`)[0];
+                popup_b06c65282b1a67c7a330d80773b8b0a9.setContent(html_600d63e5f30d344fb9d040f55b33e6ab);
+            
+        
+
+        marker_9863e05662f2eb80ccd98849343af5a1.bindPopup(popup_b06c65282b1a67c7a330d80773b8b0a9)
+        ;
+
+        
+    
+    
+            var marker_6cf534dda8ba8275157ee85afa31a574 = L.marker(
+                [-7.1342, 112.3205],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_9015c13cda91278fd38886d0f1d270e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_086bd9f4d5e0feac0fb3c47b2632eea7 = $(`<div id="html_086bd9f4d5e0feac0fb3c47b2632eea7" style="width: 100.0%; height: 100.0%;">SMK BUSTANUL THULLAB</div>`)[0];
+                popup_9015c13cda91278fd38886d0f1d270e6.setContent(html_086bd9f4d5e0feac0fb3c47b2632eea7);
+            
+        
+
+        marker_6cf534dda8ba8275157ee85afa31a574.bindPopup(popup_9015c13cda91278fd38886d0f1d270e6)
+        ;
+
+        
+    
+    
+            var marker_d1ad3b26d7cec6c4660c58ae468807d5 = L.marker(
+                [-7.1747, 112.1928],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_8c1e89681976d9b6e8828f7446973210 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f564fa81da34e9accd5f36d8de0b101 = $(`<div id="html_3f564fa81da34e9accd5f36d8de0b101" style="width: 100.0%; height: 100.0%;">SMK MUHAMMADIYAH 7 KEDUNGPRING</div>`)[0];
+                popup_8c1e89681976d9b6e8828f7446973210.setContent(html_3f564fa81da34e9accd5f36d8de0b101);
+            
+        
+
+        marker_d1ad3b26d7cec6c4660c58ae468807d5.bindPopup(popup_8c1e89681976d9b6e8828f7446973210)
+        ;
+
+        
+    
+    
+            var marker_95a900b985b9c747c348f84fc4dd7c1c = L.marker(
+                [-7.0989, 112.3315],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_4e758343784e4303ab44d1610fcf7b04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_081cfc2e34b5926998fe9c9e99360a00 = $(`<div id="html_081cfc2e34b5926998fe9c9e99360a00" style="width: 100.0%; height: 100.0%;">SMKS PGRI SUKODADI</div>`)[0];
+                popup_4e758343784e4303ab44d1610fcf7b04.setContent(html_081cfc2e34b5926998fe9c9e99360a00);
+            
+        
+
+        marker_95a900b985b9c747c348f84fc4dd7c1c.bindPopup(popup_4e758343784e4303ab44d1610fcf7b04)
+        ;
+
+        
+    
+    
+            var marker_726f46440b3a979b934695d6acfbd332 = L.marker(
+                [-7.1724, 112.222],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_b9b7c9303f7514c8c4c4760fea803325 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b60209a9c52321cb0fdb984444bed15b = $(`<div id="html_b60209a9c52321cb0fdb984444bed15b" style="width: 100.0%; height: 100.0%;">SMKS NU 2 KEDUNGPRING</div>`)[0];
+                popup_b9b7c9303f7514c8c4c4760fea803325.setContent(html_b60209a9c52321cb0fdb984444bed15b);
+            
+        
+
+        marker_726f46440b3a979b934695d6acfbd332.bindPopup(popup_b9b7c9303f7514c8c4c4760fea803325)
+        ;
+
+        
+    
+    
+            var marker_a096dc3b97eed8100460090ba9d91f83 = L.marker(
+                [-7.1726, 112.3931],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_223eb0604a99509564a1a054339c7a07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dea11f84cf195fef3f5f2c3d9b10e17f = $(`<div id="html_dea11f84cf195fef3f5f2c3d9b10e17f" style="width: 100.0%; height: 100.0%;">SMK AL-FUTUH TIKUNG</div>`)[0];
+                popup_223eb0604a99509564a1a054339c7a07.setContent(html_dea11f84cf195fef3f5f2c3d9b10e17f);
+            
+        
+
+        marker_a096dc3b97eed8100460090ba9d91f83.bindPopup(popup_223eb0604a99509564a1a054339c7a07)
+        ;
+
+        
+    
+    
+            var marker_45b9c949a04f9db4cb93cf3eefe0c1e3 = L.marker(
+                [-6.8765, 112.2911],
+                {
+}
+            ).addTo(map_679978ca5b1f163335a50ce7ffbdf2b6);
+        
+    
+        var popup_ef179c7b4a3bfbbd14cadf2c90c45c64 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ad1d4d106a4557d33be349558666d09 = $(`<div id="html_8ad1d4d106a4557d33be349558666d09" style="width: 100.0%; height: 100.0%;">SMK MUHAMMADIYAH 2 BRONDONG</div>`)[0];
+                popup_ef179c7b4a3bfbbd14cadf2c90c45c64.setContent(html_8ad1d4d106a4557d33be349558666d09);
+            
+        
+
+        marker_45b9c949a04f9db4cb93cf3eefe0c1e3.bindPopup(popup_ef179c7b4a3bfbbd14cadf2c90c45c64)
+        ;
+
+        
+    
+</script>
+</html>
